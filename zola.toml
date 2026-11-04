@@ -35,6 +35,6 @@ socials = [
   { name = "Email", url = "mailto:public@sidoshi.com" },
   { name = "Bluesky", url = "https://bsky.app/profile/sidoshi.com" },
   { name = "GitHub", url = "https://github.com/sidoshi" },
-  { name = "Codeberg", url = "https://codeberg.org/sidoshi" },
   { name = "Tangled", url = "https://tangled.org/sidoshi.com" },
+  { name = "StoryGraph", url = "https://app.thestorygraph.com/profile/sidoshi" },
 ]
