@@ -37,4 +37,5 @@ socials = [
   { name = "GitHub", url = "https://github.com/sidoshi" },
   { name = "Tangled", url = "https://tangled.org/sidoshi.com" },
   { name = "StoryGraph", url = "https://app.thestorygraph.com/profile/sidoshi" },
+  { name = "SoundCloud", url = "https://soundcloud.com/sidoshi/likes" },
 ]
